@@ -39,3 +39,46 @@
 - 🧠 Improving my Data Structures and Algorithms.
 - 🚀 Building practical development projects.
 - 💡 Exploring new technologies and tools.
+---
+
+## 🚀 Featured Projects
+
+### 📚 1. BookBazaar – Smart Used Book Marketplace
+A platform that allows students and readers to buy, sell, rent and donate used books. It uses Python and OpenCV to scan and analyze book conditions through images.
+
+**Key Features:**
+- Book condition detection using OpenCV.
+- Image-based book analysis.
+- Buy, sell, rent and donate books.
+- Book listing and categorization.
+
+**Technologies:** Python, OpenCV, JavaScript, Node.js, HTML, CSS
+
+---
+
+### 🔐 2. SecureLog-Analyzer – Security Log Analysis
+A Python-based security project that analyzes system logs to identify suspicious activities and potential security threats.
+
+**Key Features:**
+- Log file analysis.
+- Suspicious activity detection.
+- IP address analysis.
+- Security risk identification.
+- Risk-level classification.
+
+**Technologies:** Python, Log Analysis, Cybersecurity
+
+---
+
+### ⚡ 3. VibriGen – Vibration-Based Energy Generation
+An innovative project that explores electricity generation through mechanical vibrations and provides reports about the generated electrical energy.
+
+**Key Features:**
+- Vibration-based energy generation.
+- Electricity generation measurement.
+- Energy data analysis.
+- Automatic report generation.
+
+**Technologies:** Python, Data Analysis, Report Generation, Electronics
+
+---
