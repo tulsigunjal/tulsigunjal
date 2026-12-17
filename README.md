@@ -28,3 +28,14 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,mysql,github,vscode" />
 </p>
+<hr>
+
+<h2 align="left">🌱 Currently Learning</h2>
+
+- 🐍 Improving my Python programming skills.
+- 🌐 Learning Frontend Development.
+- ⚙️ Exploring Backend Development.
+- 🗄️ Practicing SQL and Database Management.
+- 🧠 Improving my Data Structures and Algorithms.
+- 🚀 Building practical development projects.
+- 💡 Exploring new technologies and tools.
