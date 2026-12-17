@@ -106,3 +106,14 @@ An innovative project that explores electricity generation through mechanical vi
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tulsigunjal&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
+<hr>
+
+<h3 align="center">✨ Thank You for Visiting My Profile! ✨</h3>
+
+<p align="center">
+  <i>Always learning, always growing, and building something new.</i>
+</p>
+
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me!
+</p>
