@@ -1,3 +1,23 @@
 <p align="center">
   <img src="github_image.png" width="100%" alt="Tulsi Gunjal GitHub Banner">
 </p>
+<hr>
+
+<h2 align="center">Hi 👋, I'm Tulsi Gunjal</h2>
+
+<h3 align="center">
+  Third Year AI & DS Student 
+</h3>
+
+<p align="center">
+  Passionate about building applications and learning new technologies.
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 Currently pursuing Third Year in Artificial Intelligence and Data Science.
+- 💻 Interested in Full Stack Development.
+- 🚀 Interested in developing real-world applications.
+- 📚 Continuously improving my programming and problem-solving skills.
