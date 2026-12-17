@@ -99,3 +99,10 @@ An innovative project that explores electricity generation through mechanical vi
     <img src="https://img.icons8.com/color/48/gmail-new.png" width="45" />
   </a>
 </p>
+<hr>
+
+<h2 align="center">💻 Most Used Languages</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tulsigunjal&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
