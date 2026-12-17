@@ -21,3 +21,10 @@
 - 💻 Interested in Full Stack Development.
 - 🚀 Interested in developing real-world applications.
 - 📚 Continuously improving my programming and problem-solving skills.
+<hr>
+
+<h2 align="left">🛠️ Languages and Technologies</h2>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,mysql,github,vscode" />
+</p>
